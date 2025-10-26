@@ -1,12 +1,12 @@
-import './App.css'
+import './App.css';
+import Header from './assets/components/Header';
 
 function App() {
-
   return (
     <>
-    <div>Empty</div>
+      <Header />
     </>
-  )
+  );
 }
 
-export default App
+export default App;
