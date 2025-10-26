@@ -12,7 +12,7 @@ export const songsData = [
           'Will the real Slim Shady please stand up?',
           "We're gonna have a problem here",
         ],
-        image: './img/real-slim-shady.png',
+        image: './src/img/real-slim-shady.png',
       },
       {
         text: [
@@ -94,7 +94,7 @@ export const songsData = [
           '(Da-da-da, da, da, da, da, da, da)',
           '(Da-da-da, da, da, da, da)',
         ],
-        image: './img/houdini.png',
+        image: './src/img/houdini.png',
       },
       {
         text: [
@@ -141,7 +141,7 @@ export const songsData = [
           'Would you capture it or just let it slip?',
           'Yo',
         ],
-        image: './img/lose-yourself.jpg',
+        image: './src/img/lose-yourself.png',
       },
       {
         text: [

@@ -1,9 +1,9 @@
-import React from 'react';
 import { songsData } from '../../../data/songs';
 import styles from './MainContent.module.scss';
 
 function MainContent() {
   const song = songsData[0];
+
   return (
     <main className={styles.mainContent}>
       <h1 className={styles.title}>{song.title.toUpperCase()}</h1>

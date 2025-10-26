@@ -1,0 +1,29 @@
+.articleStyle {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 20px;
+}
+
+.textWrapper {
+  flex: 1;
+
+  .paragraph {
+    padding: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
+      'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  }
+}
+
+.imageWrapper {
+  max-width: 450px;
+  max-height: 450px;
+  flex: 1;
+
+  .image {
+    flex-grow: 1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
