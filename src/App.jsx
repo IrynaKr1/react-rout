@@ -1,10 +1,10 @@
 import './App.css';
-import Header from './assets/components/Header';
+import MainPage from './pages/MainPage';
 
 function App() {
   return (
     <>
-      <Header />
+      <MainPage />
     </>
   );
 }
