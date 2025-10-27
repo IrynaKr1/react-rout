@@ -1,7 +1,4 @@
 .footer {
-  position: fixed;
-  left: 0;
-  bottom: 0;
   width: 100%;
   background-color: grey;
   color: black;
@@ -9,5 +6,6 @@
   text-align: center;
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande',
     'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-padding: 10px;
+  padding: 10px;
+  flex-shrink: 0;
 }

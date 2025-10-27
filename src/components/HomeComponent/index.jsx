@@ -40,7 +40,7 @@ function Home() {
         </div>
         <div className={styles.imageWrapper}>
           <img
-            src='./src/img/Eminem.jpeg'
+            src='/img/Eminem.jpeg'
             alt='Eminem'
             className={styles.image}
           />

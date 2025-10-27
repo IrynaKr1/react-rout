@@ -1,8 +1,11 @@
-import { songsData } from '../../../data/songs';
+import { useParams } from 'react-router';
+import { songsData } from '../../assets/data/songs';
 import styles from './MainContent.module.scss';
 
 function MainContent() {
-  const song = songsData[0];
+  const { songId } = useParams();
+
+  const song = songsData.find((s) => s.id === songId) || songsData[0];
 
   return (
     <main className={styles.mainContent}>

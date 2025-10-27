@@ -3,6 +3,8 @@
   gap: 20px;
   align-items: center;
   padding: 20px;
+  overflow-y: auto;
+  height: 100%;
 }
 
 .textWrapper {
@@ -19,6 +21,7 @@
   max-width: 450px;
   max-height: 450px;
   flex: 1;
+  flex-shrink: 0;
 
   .image {
     flex-grow: 1;
