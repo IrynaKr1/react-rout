@@ -1,9 +1,6 @@
 // https://dribbble.com/shots/3947723-Portfolio-404
 
-html,
-body,
-head,
-style {
+.container {
   &,
   &::after,
   &::before {
@@ -79,7 +76,7 @@ head {
   }
 }
 
-html {
+.container {
   background: #f9f9f9;
   font-family: system-ui, Helvetica, Roboto, sans-serif;
   text-align: center;
@@ -109,7 +106,7 @@ html {
   }
 }
 
-body {
+.container {
   width: 100vw;
   height: 100vh;
   overflow-x: hidden;
