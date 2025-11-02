@@ -9,7 +9,7 @@ function LeftNavBar() {
       <ul className={styles.songList}>
         {songsData.map((song) => (
           <li key={song.id} className={styles.songItem}>
-            <Link to={`/songs/${song.id}`}>{song.title}</Link>
+            <Link className={styles.songLink} to={`/songs/${song.id}`}>{song.title}</Link>
           </li>
         ))}
       </ul>
